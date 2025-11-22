@@ -1,0 +1,27 @@
+columns format version: 1
+25 columns:
+`id` UInt64
+`created_at` DateTime
+`company_name` LowCardinality(String)
+`domain` LowCardinality(String)
+`first_name` LowCardinality(String)
+`last_name` LowCardinality(String)
+`full_name` String
+`title` String
+`seniority` LowCardinality(String)
+`department` LowCardinality(String)
+`email` String
+`email_status` LowCardinality(String)
+`phone` String
+`country` LowCardinality(String)
+`region` LowCardinality(String)
+`city` LowCardinality(String)
+`industry` LowCardinality(String)
+`employees_range` LowCardinality(String)
+`revenue_range` LowCardinality(String)
+`funding_stage` LowCardinality(String)
+`technologies` Array(LowCardinality(String))
+`keywords` Array(LowCardinality(String))
+`source` LowCardinality(String)
+`is_active` UInt8
+`last_enriched_at` DateTime

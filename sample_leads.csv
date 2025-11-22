@@ -1,0 +1,5 @@
+person_name,person_title,company_name,person_email,person_city,person_country,company_industry,company_size,revenue,technologies,keywords
+John Doe,Software Engineer,Tech Corp,john@techcorp.com,San Francisco,US,Technology,100,1000000,python|react,coding|engineering
+Jane Smith,VP Sales,Sales Inc,jane@salesinc.com,New York,US,Sales,50,5000000,salesforce,sales|management
+Alice Jones,CEO,Startup Co,alice@startup.com,London,UK,Technology,10,100000,aws|docker,startup|founder
+Bob Brown,Marketing Manager,Marketing Pro,bob@marketing.com,Berlin,DE,Marketing,200,20000000,google ads,marketing|seo

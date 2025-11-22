@@ -1,0 +1,2 @@
+ATTACH DATABASE _ UUID 'c72a98eb-cc2c-45c8-89cb-6a5309c8bcf2'
+ENGINE = Atomic

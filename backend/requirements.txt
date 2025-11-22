@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+asyncpg
+sqlalchemy[aio]
+clickhouse-driver
+redis
+rq
+boto3
+pydantic
+python-dotenv
+requests
+sentry-sdk
+psycopg2-binary
+aiofiles
+python-multipart

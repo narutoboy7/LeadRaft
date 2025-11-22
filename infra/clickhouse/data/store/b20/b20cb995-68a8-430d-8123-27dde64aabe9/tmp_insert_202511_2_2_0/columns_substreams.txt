@@ -1,0 +1,90 @@
+columns substreams version: 1
+25 columns:
+1 substreams for column `id`:
+	id
+1 substreams for column `created_at`:
+	created_at
+3 substreams for column `company_name`:
+	company_name.dict_prefix
+	company_name.dict
+	company_name
+3 substreams for column `domain`:
+	domain.dict_prefix
+	domain.dict
+	domain
+3 substreams for column `first_name`:
+	first_name.dict_prefix
+	first_name.dict
+	first_name
+3 substreams for column `last_name`:
+	last_name.dict_prefix
+	last_name.dict
+	last_name
+1 substreams for column `full_name`:
+	full_name
+1 substreams for column `title`:
+	title
+3 substreams for column `seniority`:
+	seniority.dict_prefix
+	seniority.dict
+	seniority
+3 substreams for column `department`:
+	department.dict_prefix
+	department.dict
+	department
+1 substreams for column `email`:
+	email
+3 substreams for column `email_status`:
+	email_status.dict_prefix
+	email_status.dict
+	email_status
+2 substreams for column `phone`:
+	phone.sparse.idx
+	phone
+3 substreams for column `country`:
+	country.dict_prefix
+	country.dict
+	country
+3 substreams for column `region`:
+	region.dict_prefix
+	region.dict
+	region
+3 substreams for column `city`:
+	city.dict_prefix
+	city.dict
+	city
+3 substreams for column `industry`:
+	industry.dict_prefix
+	industry.dict
+	industry
+3 substreams for column `employees_range`:
+	employees_range.dict_prefix
+	employees_range.dict
+	employees_range
+3 substreams for column `revenue_range`:
+	revenue_range.dict_prefix
+	revenue_range.dict
+	revenue_range
+3 substreams for column `funding_stage`:
+	funding_stage.dict_prefix
+	funding_stage.dict
+	funding_stage
+4 substreams for column `technologies`:
+	technologies.dict_prefix
+	technologies.size0
+	technologies.dict
+	technologies
+4 substreams for column `keywords`:
+	keywords.dict_prefix
+	keywords.size0
+	keywords.dict
+	keywords
+3 substreams for column `source`:
+	source.dict_prefix
+	source.dict
+	source
+1 substreams for column `is_active`:
+	is_active
+2 substreams for column `last_enriched_at`:
+	last_enriched_at.sparse.idx
+	last_enriched_at
