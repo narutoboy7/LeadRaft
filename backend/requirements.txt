@@ -7,9 +7,16 @@ redis
 rq
 boto3
 pydantic
+email-validator
 python-dotenv
 requests
 sentry-sdk
 psycopg2-binary
 aiofiles
 python-multipart
+clerk-backend-api
+pyjwt
+cryptography
+bcrypt
+prometheus-client
+prometheus-fastapi-instrumentator

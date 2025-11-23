@@ -50,6 +50,15 @@ def bucket_revenue(rval):
     if rv < 1e8: return '10M-100M'
     return '100M+'
 
+def parse_enriched_date(date_str):
+    """Parse enriched date with error handling"""
+    if not date_str:
+        return datetime(1970, 1, 1)
+    try:
+        return datetime.strptime(date_str, '%Y-%m-%d %H:%M:%S')
+    except ValueError:
+        return datetime(1970, 1, 1)
+
 def ingest_csv(path='/mnt/data/DataSet.csv', batch=2000):
     ensure_redis_index()
     with open(path, newline='', encoding='utf-8') as f:
@@ -97,7 +106,7 @@ def ingest_csv(path='/mnt/data/DataSet.csv', batch=2000):
                 'keywords': keywords,
                 'source': row.get('_index') or '',
                 'is_active': 1,
-                'last_enriched_at': datetime.strptime(row.get('person_vacuumed_at') or '1970-01-01 00:00:00', '%Y-%m-%d %H:%M:%S')
+                'last_enriched_at': parse_enriched_date(row.get('person_vacuumed_at'))
             })
 
             batch_vendor.append({
@@ -105,7 +114,8 @@ def ingest_csv(path='/mnt/data/DataSet.csv', batch=2000):
                 'vendor_id': row.get('_id') or '',
                 'vendor_index': row.get('_index') or '',
                 'vendor_type': row.get('_type') or '',
-                'raw_json': json.dumps(row)
+                'raw_json': json.dumps(row),
+                'created_at': created_at
             })
 
             batch_text.append({
@@ -114,7 +124,8 @@ def ingest_csv(path='/mnt/data/DataSet.csv', batch=2000):
                 'person_title_full': row.get('person_title') or '',
                 'company_description': row.get('company_description') or '',
                 'linkedin_url': row.get('person_linkedin_url') or '',
-                'other_urls': []
+                'other_urls': [],
+                'created_at': created_at
             })
 
             # index to RediSearch as HASH (fast)
@@ -152,3 +163,5 @@ if __name__ == "__main__":
         ingest_csv(sys.argv[1])
     else:
         ingest_csv()
+
+
